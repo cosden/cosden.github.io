@@ -12,7 +12,7 @@ How do we pay for them?
 How do people enter the field?
 How do they advance and stay?
  
-Five years later I went back to those questions for a keynote at the [RSE-HPC-2026 workshop](https://us-rse.org/rse-hpc-2026/agenda/) at SC26.
+Five years later I went back to those questions for an invited talk at the [RSE-HPC-2026 workshop](https://us-rse.org/rse-hpc-2026/agenda/) at SC26.
 At Princeton we had real answers to most of them.
 [The group that started in 2016](https://doi.org/10.1109/MCSE.2023.3264113) with two RSEs is now 40 people working with more than 20 departments.
 We found a home and [built a career ladder](https://doi.org/10.1016/j.future.2026.108574).
