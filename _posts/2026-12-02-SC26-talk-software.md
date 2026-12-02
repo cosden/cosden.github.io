@@ -22,7 +22,7 @@ There are far [more doors into the field](https://doi.org/10.1109/MCSE.2023.3258
 Things were looking pretty good.
  
 ## And then 2025 happened
- 
+<!--more-->
 In January, [Mark Zuckerberg](https://fortune.com/2025/01/24/mark-zuckerberg-ai-engineer-capex-spend) said AI would soon do the work of a mid-level engineer.
 In February, [Andrej Karpathy](https://x.com/karpathy/status/1886192184808149383) gave us the phrase “vibe coding” for writing software without looking at the code.
 By April, [Eric Schmidt](https://officechai.com/ai/vast-majority-of-programmers-will-be-replaced-with-ai-in-a-year-eric-schmidt/) was predicting that most programmers would be replaced within a year.
