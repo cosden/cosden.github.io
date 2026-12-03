@@ -19,7 +19,7 @@ We found a home and [built a career ladder](https://doi.org/10.1016/j.future.202
 Funding is better than it was, and funding agencies (e.g. [NSF](https://www.nsf.gov/funding/opportunities/training-based-workforce-development-advanced/nsf23-520/solicitation) and [NIH](https://grants.nih.gov/grants/guide/rfa-files/RFA-OD-24-011.html)) now use the term RSE in their solicitations.
 There are far [more doors into the field](https://doi.org/10.1109/MCSE.2023.3258630) than there used to be.
  
-Things were looking pretty good.
+Heading into 2025, things were looking pretty good.
  
 ## And then 2025 happened
 <!--more-->
@@ -39,9 +39,9 @@ The people best placed to use the tools well were the ones, rightfully so, most 
  
 The fourth thing was not a conversation.
 It was a silence.
-PIs who would normally have come to us with a new project weren't showing up.
-They weren't pitching us on their projects, they weren't asking for help.
-They were not talking to us at all.
+The informal conversations we usually had with PIs about ideas for small new projects went quiet.
+PIs weren't pitching us on those projects, they weren't asking for help.
+On the small stuff, they were not talking to us at all.
  
 ## What we did
  
@@ -85,7 +85,7 @@ The first draft did.
  
 ## Feedback from the HPC crowd
  
-In the talk I compared what a researcher brought us in 2023 with what they bring now.
+In the SC26 talk I compared what a researcher brought us in 2023 with what they bring now.
 Then it was an idea and maybe a script.
 Now it is a working prototype that nobody fully understands.
 Several people told me afterward that this is not new.
@@ -111,7 +111,7 @@ They have come back in a different form.
 | 2021 | 2026 |
 | --- | --- |
 | Where do RSEs fit? | How does the role change with AI? |
-| How do we pay for them? | Who funds tools and learning? |
+| How do we pay for them? | How do we fund RSE time, tools, and training? |
 | How do people enter? | How do new RSEs develop judgment? |
 | How do they advance and stay? | What expertise do we value, recognize, and reward? |
  
